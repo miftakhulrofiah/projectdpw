@@ -1,0 +1,95 @@
+:root {
+    --primary-color: #0d6efd;
+    --primary-dark: #0a58ca;
+    --success-color: #198754;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    --transition-smooth: all 0.2s ease-in-out;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+}
+
+.custom-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: var(--card-shadow);
+    transition: var(--transition-smooth);
+}
+
+.live-invoice-box {
+    border: 2px dashed var(--success-color);
+    background-color: #f4fbf7;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.booth-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    max-width: 100%;
+}
+
+.booth-item {
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: var(--transition-smooth);
+}
+
+.booth-empty {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border: 2px solid var(--success-color); 
+}
+
+.booth-filled {
+    background-color: #f8d7da;
+    color: #842029;
+    border: 2px solid var(--danger-color); 
+}
+
+.badge-lunas { background-color: var(--success-color); color: white; }
+.badge-menunggu { background-color: var(--warning-color); color: #000; }
+.badge-batal { background-color: var(--danger-color); color: white; }
+
+.page-section {
+    display: none;
+}
+
+.page-section.active-page {
+    display: block;
+    animation: fadeIn 0.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.btn-landing-daftar {
+    background-color: #0000ff; 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: var(--transition-smooth);
+}
+
+.btn-landing-daftar:hover {
+    background-color: #00008b;
+    color: white;
+    box-shadow: 0 4px 12px rgba(25, 135, 84, 0.2); 
+}
